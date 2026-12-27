@@ -30,7 +30,7 @@ window.SITE_CONFIG = {
   // Пока ссылки нет — оставьте пустые кавычки: на сайте будет
   // написано «Скоро в RuStore».
   // Пример: "https://www.rustore.ru/catalog/app/ru.masterskaya.sezonov"
-  ruStoreUrl: "",
+  ruStoreUrl: "https://www.rustore.ru/catalog/app/ru.masterskaya.sezonov",
 
   // 🔴 ЗАМЕНИТЬ: дата последнего обновления политики.
   // Пример: "20 декабря 2026"
